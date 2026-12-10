@@ -1,0 +1,7 @@
+name: CI Check
+description: Run verification check
+
+runs:
+  using: node24
+  main: index.js
+
